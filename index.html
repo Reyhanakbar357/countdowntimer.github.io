@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Countdown Timer</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+    <div class="kontener">
+        <h1>Countdown Timer</h1>
+
+        <div id="hitungan-mundur" class="tempat-hitungan-mundur">
+            <div class="hari"><span id="hari">00</span></div>
+            <div class="jam"><span id="jam">00</span></div>
+            <div class="menit"><span id="menit">00</span></div>
+            <div class="detik"><span id="detik">00</span></div>
+        </div>
+
+        <h4>Masukkan jam, menit, dan detik</h4>
+            <div class="tempat-input">
+                <input type="number" id="input-jam" min="0" placeholder="Jam" />
+                <input type="number" id="input-menit" min="0" max="59" placeholder="Menit" />
+                <input type="number" id="input-detik" min="0" max="59" placeholder="Detik" />
+                <button id="tombol-mulai">Mulai</button>
+            </div>
+        </div>
+    <script src="script.js"></script>
+</body>
+</html>

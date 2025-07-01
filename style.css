@@ -1,0 +1,168 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ==== BODY DENGAN BACKGROUND GAMBAR ==== */
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background-image: url(image/latarbelakang.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+/* === OVERLAY GELAP AGAR TEKS KONTRAS === */
+body::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35); /* atur gelap-terangnya di sini */
+    z-index: 0;
+}
+
+/* ==== KONTENER: efek kaca transparan ==== */
+.kontener {
+    position: relative;
+    z-index: 1;
+    backdrop-filter: blur(12px);
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 16px;
+    padding: 40px 30px;
+    width: 90%;
+    max-width: 500px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    color: #f5f5f5;
+}
+
+/* ==== JUDUL ==== */
+.kontener h1 {
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: #ffe082;
+    text-shadow: 0 0 10px rgba(255, 193, 7, 0.7);
+}
+
+/* ==== KOMPONEN WAKTU ==== */
+.tempat-hitungan-mundur {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.tempat-hitungan-mundur > div {
+    background: rgba(255, 255, 255, 0.15);
+    flex: 1;
+    padding: 20px 10px;
+    border-radius: 12px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s;
+    color: #fff;
+}
+
+.tempat-hitungan-mundur > div:hover {
+    transform: scale(1.05);
+}
+
+.tempat-hitungan-mundur span {
+    display: block;
+    font-size: 2em;
+    font-weight: bold;
+}
+
+.tempat-hitungan-mundur > div::after {
+    content: attr(class);
+    display: block;
+    font-size: 0.75em;
+    color: #ccc;
+    margin-top: 5px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* ==== INPUT & TOMBOL ==== */
+.tempat-input {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+#tombol-mulai {
+    background-color: rgba(0, 200, 150, 0.6); /* hijau toska semi-transparan */
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 6px;
+    padding: 10px 20px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s, box-shadow 0.3s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+#tombol-mulai:hover {
+    background-color: rgba(0, 230, 200, 0.8); /* lebih terang */
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(0, 255, 200, 0.5); /* glow lembut */
+}
+
+
+input {
+    padding: 10px;
+    font-size: 1em;
+    width: 80px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 6px;
+    text-align: center;
+    outline: none;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #fff;
+}
+
+input::placeholder {
+    color: #eee;
+}
+
+input:focus {
+    border-color: #fff59d;
+}
+
+/* ==== TOMBOL ==== */
+button {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 6px;
+    padding: 10px 20px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+    transform: scale(1.03);
+}
+
+/* ==== TEKS KECIL ==== */
+h4 {
+    margin-top: 30px;
+    color: #e0e0e0;
+    font-weight: normal;
+}
+
+/* ==== ANIMASI NOTIFIKASI ==== */
+@keyframes fadein {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
