@@ -104,4 +104,6 @@ Pause clears the active interval without resetting `waktuSisa`. Resume restarts 
 
 ## 📄 License
 
-No license file is currently included in this repository. License terms have not been specified.
+This project is licensed under the [MIT License](LICENSE).
+
+Copyright (c) 2026 Reyhan Akbar.
